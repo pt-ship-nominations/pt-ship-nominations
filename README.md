@@ -98,8 +98,6 @@ ________________________________________________________________________________
 
 [@tomatosu](https://github.com/tomatosu) and [@joosbocks](https://github.com/joosbocks) as Ponytown's ⋆━ Naruto & Sasuke (Narusasu) - Naruto
 
-[@c-utesy](https://github.com/c-utesy) and [@pawfectt](https://github.com/pawfectt) as Ponytown's ⋆━ Madoka & Homura (Madohomu) - PMMM / MM
-
 [@Worm-Farmer](https://github.com/Worm-Farmer) and [@LostShin3-A](https://github.com/LostShin3-A) as Ponytown's ⋆━ TheGentleman & MrCheese (gentlecheese) - Among Us Logic
 
 [@copperbottoms](https://github.com/copperbottoms) and [@chick-habit](https://github.com/chick-habit) as Ponytown's ⋆━ 2D & Murdoc - Gorillaz
@@ -127,8 +125,6 @@ ________________________________________________________________________________
 [@tamonsbside](https://github.com/tamonsbside) and [@mgcoiin](https://github.com/mgcoiin) as Ponytown's ⋆━ Skylar & Cirrus! (Skyrus) - Lost in the Cloud
 
 [@sweetdovey](https://github.com/sweetdovey) and [@L1tCigarett3](https://github.com/L1tCigarett3) as Ponytown's ⋆━ One & Three! - BFDI
-
-[@Lu4n4](https://github.com/Lu4n44) and [@antonelli](https://github.com/antoneIIi) as Ponytown's ⋆━ Haaland & Bellingham! - Men's Football
 
 [@s9oke](https://github.com/s9oke) and [@panacealove](https://github.com/panacealove) as Ponytown's ⋆━ Evilfies & Evilx2! (Platonic) - MCYT
 
@@ -162,6 +158,8 @@ ________________________________________________________________________________
 <br>
 
 [@AdmonishingInstruction](https://github.com/AdmonishingInstruction) as Ponytown's ⋆━ Alhaitham! - Genshin Impact
+
+[@antonelli](https://github.com/antoneIIi) as Ponytown's ⋆━ Oscar Piastri! - Formula 1
 
 [@ACE0FHEART5](https://github.com/ACE0FHEART5) as Ponytown's ⋆━ Chance! - Forsaken
 
