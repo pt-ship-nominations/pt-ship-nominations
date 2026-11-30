@@ -175,6 +175,8 @@ ________________________________________________________________________________
 
 [@CemeteryGatez](https://github.com/CemeteryGatez) as Ponytown's ⋆━ Jim Lake! - Tales of Arcadia
 
+[@cozyluka](https://github.com/cozyluka) as Ponytown's ⋆━ Venti! - Genshin Impact
+
 [@Cinnamorollpup](https://github.com/Cinnamorollpup) as Ponytown's ⋆━ Cinnamoroll! - Sanrio
 
 [@Crazybloxer](https://github.com/Crazybloxer) as Ponytown's ⋆━ Crazyblox! - Flood Escape
