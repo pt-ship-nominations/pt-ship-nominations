@@ -1,5 +1,5 @@
 <p align="center">Short delays may happen! Nominations ARE NOT closed!! *PLEASE* Read the rules before nominating.</p>
-<p align="center">Last wave of Nominations are in! (11/23). New nominations should be in later this week. (12/1 - 12/6) </p>
+<p align="center">New nominations should be in! (12/4) </p>
 <br>
 <p align="center">$\color{#0351a3}{𝗣𝗢𝗡𝗬𝗧𝗢𝗪𝗡​ 𝗦𝗛𝗜𝗣​ 𝗡𝗢𝗠𝗜𝗡𝗔𝗧𝗜𝗢𝗡​ 𝗣𝗔𝗚𝗘!}$</p><div align="center">
 <p align="center">$\color{#ee2689}{𝗡𝗢𝗠𝗜𝗡𝗔𝗧𝗘​ 𝗬𝗢𝗨​ 𝗔𝗡𝗗​ 𝗬𝗢𝗨𝗥 ​𝗙𝗥𝗜𝗘𝗡𝗗 ​𝗢𝗥 ​𝗣𝗔𝗥𝗧𝗡𝗘𝗥 ​𝗔𝗦 ​𝗔 ​𝗣𝗔𝗜𝗥𝗜𝗡𝗚!}$</p><div align="center">
@@ -59,6 +59,8 @@ ________________________________________________________________________________
 [@mrmichaelmike](https://github.com/mrmichaelmike) and [@ShatteredGalaxyy](https://github.com/ShatteredGalaxyy) as Ponytown's ⋆━ Odysseus & Penelope (OdyPen) - Epic The Musical / The Odyssey
 
 [@HalfBPrince](https://github.com/HalfBPrince) and [@chocolateinthecloset](https://github.com/chocolateinthecloset) as Ponytown's ⋆━ Severus Snape & Remus Lupin! (Moonprince/Snupin) - Harry Potter
+
+[@mydeiirl](https://github.com/mydeiirl) and [@PUPPHAI](https://github.com/PUPPHAI) as Mydeimos & Phainon! ⋆━ Honkai: Star Rail
 
 [@Cherryiebear](https://github.com/Cherryiebear) and [@Luna-NovaSt4r](https://github.com/Luna-NovaSt4r) as Ponytown's ⋆━ Mars & Earth! (Marth) - Solarballs
 
@@ -151,6 +153,19 @@ I cannot find Finn's github, if you could kindly link it in our ATA that'd be fa
 
 [@Remmymy](https://github.com/Remmymy) and [@LiebexundHass](https://github.com/LiebexundHass) as Ponytown's ⋆━ Itoshi Rin & Ryusei Shidou! - Blue Lock
 
+[@0SEVN7](https://github.com/0SEVN7) and [@voidpup](https://github.com/voidpup) as Ponytown's ⋆━ 007n7 and Noli! (77noli) - Forsaken
+
+[@B1TTER-PUPP3T](https://github.com/B1TTER-PUPP3T) and [@Takanobule](https://github.com/Takanobule) as Ponytown's ⋆━ Manjiro & Draken! - Tokyo Revengers
+
+[@silencedlove](https://github.com/silencedlove) and [@rosesnchampagne](https://github.com/rosesnchampagne) as Ponytown's ⋆━ Shuichi & Rantaro! - Danganronpa
+
+[@hunger4life](https://github.com/hunger4life) and [@m4ckz0](https://github.com/m4ckz0) as Ponytown's ⋆━ Macaque & Wukong! (ShadowPeach) - Lego Monkie Kid
+
+[@zBankaSoli](https://github.com/zBankaSoli) and [@M4rkus101](https://github.com/M4rkus101) as Ponytown's ⋆━ Cappy0 & Rochas313! - RBLX ARG
+
+[@A-ReGect](https://github.com/A-ReGect) and [@miamimortyirl](https://github.com/miamimortyirl) as Ponytown's ⋆━ Camryn & Rusty! - TMIRB\
+I couldn't find Morty's other github, I hope this one is okay!
+
 <br>
 __________________________________________________________________________________________
 <br>
@@ -165,7 +180,7 @@ ________________________________________________________________________________
 
 [@Aspenolia](https://github.com/Aspenolia) as Ponytown's ⋆━ Azurewrath! - Forsaken
 
-[@BLOODY-STREAM](https://github.com/BLOODY-STREAM) as Ponytown's ⋆━ Joseph Joestar! - JoJo's Bizarre Adventure
+[@B1TTER-PUPP3T](https://github.com/B1TTER-PUPP3T) as Ponytown's ⋆━ Manjiro Sano! - Tokyo Revengers
 
 [@biteofme](https://github.com/biteofme) as Ponytown's ⋆━ Mavis! - Hotel Transylvania
 
@@ -178,6 +193,8 @@ ________________________________________________________________________________
 [@cozyluka](https://github.com/cozyluka) as Ponytown's ⋆━ Venti! - Genshin Impact
 
 [@Cinnamorollpup](https://github.com/Cinnamorollpup) as Ponytown's ⋆━ Cinnamoroll! - Sanrio
+
+[@CinnamonSwirlHaze](@https://github.com/CinnamonSwirlHaze) as Ponytown's ⋆━ Bee! - Bee and Puppycat
 
 [@Crazybloxer](https://github.com/Crazybloxer) as Ponytown's ⋆━ Crazyblox! - Flood Escape
 
@@ -239,7 +256,9 @@ ________________________________________________________________________________
 
 [@LAWRIE](https://github.com/LAWRlE) as Ponytown's ⋆━ Lawrie! - Brawl Stars
 
-[@LuckOfTheGambler](https://github.com/LuckOfTheGambler) as Ponytown's ⋆━ Aventurine! - Honkai Star Rail
+[@LuckOfTheGambler](https://github.com/LuckOfTheGambler) as Ponytown's ⋆━ Aventurine! - Honkai: Star Rail
+
+[@mydeiirl](https://github.com/mydeiirl) as Ponytown's ⋆━ Mydeimos! - Honkai: Star Rail
 
 [@MYlastgoodby3](https://github.com/MYlastgoodby3) as Ponytown's ⋆━ Mipha! - Legend of Zelda, BOTW
 
