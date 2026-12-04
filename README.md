@@ -194,7 +194,7 @@ ________________________________________________________________________________
 
 [@Cinnamorollpup](https://github.com/Cinnamorollpup) as Ponytown's ⋆━ Cinnamoroll! - Sanrio
 
-[@CinnamonSwirlHaze](@https://github.com/CinnamonSwirlHaze) as Ponytown's ⋆━ Bee! - Bee and Puppycat
+[@CinnamonSwirlHaze](https://github.com/CinnamonSwirlHaze) as Ponytown's ⋆━ Bee! - Bee and Puppycat
 
 [@Crazybloxer](https://github.com/Crazybloxer) as Ponytown's ⋆━ Crazyblox! - Flood Escape
 
