@@ -212,6 +212,8 @@ ________________________________________________________________________________
 
 [@DefenderOfTomorrow](https://github.com/DefenderOfTomorrow) as Ponytown's ⋆━ Jayce! - Arcane ᛝ League of Legends
 
+[@DearNeptune](https://github.com/DearNeptune) as Ponytown's ⋆━ Gojo! - Jujutsu Kaisen
+
 [@desauIniers](https://github.com/desauIniers) as Ponytown's ⋆━ Jeff The Killer! - Creepypasta
 
 [@felixerine](https://github.com/felixerine) as Ponytown's ⋆━ Raymond The Mouse!
@@ -268,8 +270,6 @@ ________________________________________________________________________________
 
 [@mydearmelancholy](https://github.com/mydearmeIancholy) as Ponytown's ⋆━ Power! - Chainsaw Man
 
-[Neptune](https://fluffle.cc/planetcircus) as Ponytown's ⋆━ Gojo! - Jujutsu Kaisen
-
 [@naturalharmoniaa](https://github.com/naturalharmoniaa) as Ponytown's ⋆━ Natural Harmonia Gropius! - Pokemon
 
 [@NikaMokochi](https://github.com/NikaMokochi) as Ponytown's ⋆━ Pizza Guy! - Pizza Guy Beta
@@ -290,7 +290,7 @@ ________________________________________________________________________________
 
 [@sanguinesilence](https://github.com/sanguinesilence) as Ponytown's ⋆━ Blot! - Dandy's World
 
-[Tounaki](https://tounaki.straw.page/) as Ponytown's ⋆━ Jean Grey! - Marvel
+[@SwiftVie](https://github.com/SwiftVie) as Ponytown's ⋆━ Jean Grey! - Marvel
 
 [@twottimey](https://github.com/twottimey) as Ponytown's ⋆━ Two Time! - Forsaken
 
