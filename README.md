@@ -234,6 +234,8 @@ ________________________________________________________________________________
 
 [@hoobae](https://github.com/hoobae) as Ponytown's ⋆━ Mizi! - Alien Stage
 
+[@hashtag-dylitta](https://github.com/hashtag-dylitta) as Ponytown's ⋆━ Pinkie Pie! - My Little Pony
+
 [@iTrappedFan](https://github.com/itrappedfan) as Ponytown's ⋆━ Froggydude! - MCYT
 
 [@Jeverus](https://github.com/Jeverus) as Ponytown's ⋆━ Slasher! - Forsaken
