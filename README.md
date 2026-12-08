@@ -138,8 +138,7 @@ ________________________________________________________________________________
 
 [@skephaloyaoi](https://github.com/skephaloyaoi) and [@AdiosT0reador](https://github.com/AdiosT0reador) as Ponytown's ⋆━ Mapicc & Spokeishere! (Platonic) - MCYT
 
-[@damon-hill](https://github.com/damon-hill), [@DERREDBARON](https://github.com/DERREDBARON) and @flyingfinn as Ponytown's ⋆━ Mika Hakkinen, Damon Hill & Michael Schumacher!\
-I cannot find Finn's github, if you could kindly link it in our ATA that'd be fantastic! Much love
+[@damon-hill](https://github.com/damon-hill), [@DERREDBARON](https://github.com/DERREDBARON) and [@fIyingfinn](https://github.com/fIyingfinn) as Ponytown's ⋆━ Mika Hakkinen, Damon Hill & Michael Schumacher!
 
 [@Akitoyota](https://github.com/Akitoyota) and [@lananannan](https://github.com/lananannan) as Ponytown's ⋆━ Miles Edgeworth & Phoenix Wright! - Ace Attorney
 
@@ -163,8 +162,7 @@ I cannot find Finn's github, if you could kindly link it in our ATA that'd be fa
 
 [@zBankaSoli](https://github.com/zBankaSoli) and [@M4rkus101](https://github.com/M4rkus101) as Ponytown's ⋆━ Cappy0 & Rochas313! - RBLX ARG
 
-[@A-ReGect](https://github.com/A-ReGect) and [@miamimortyirl](https://github.com/miamimortyirl) as Ponytown's ⋆━ Camryn & Rusty! - TMIRB\
-I couldn't find Morty's other github, I hope this one is okay!
+[@A-ReGect](https://github.com/A-ReGect) and [@rustylove](https://github.com/rustylove) as Ponytown's ⋆━ Camryn & Rusty! - TMIRB
 
 <br>
 __________________________________________________________________________________________
