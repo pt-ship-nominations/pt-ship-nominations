@@ -274,8 +274,6 @@ ________________________________________________________________________________
 
 [@naturalharmoniaa](https://github.com/naturalharmoniaa) as Ponytown's ⋆━ Natural Harmonia Gropius! - Pokemon
 
-[@NikaMokochi](https://github.com/NikaMokochi) as Ponytown's ⋆━ Pizza Guy! - Pizza Guy Beta
-
 [@oliviaoriley15-sketch](https://github.com/oliviaoriley15-sketch) as Ponytown's ⋆━ Heimerdinger! - Arcane ᛝ League of Legends
 
 [@onemorewish](https://github.com/onemorewish) as Ponytown's ⋆━ Princezam! - Lifesteal SMP
