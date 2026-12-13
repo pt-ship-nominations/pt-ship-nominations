@@ -1,5 +1,17 @@
 <p align="center">Short delays may happen! Nominations ARE NOT closed!! *PLEASE* Read the rules before nominating.</p>
-<p align="center">New nominations should be in! (12/4) Happy December! New wave of nominations should be in by next week. Been busy!</p>
+<p align="center">New nominations should be in! (12/4) Happy December!</p>
+
+_______________________________________________________________________________________________________________________________
+
+<p align="center">Update ; December 12th</p>
+
+<p align="center">There is a small delay due to me being busy with the holidays & family.</p>
+<p align="center">Newer nominations & nomination edits should be in some time before Saturday, December 19th.</p>
+<p align="center">Feel free to continue nominating! I promise we see them.</p>
+<p align="center">Nominations are not closed and will not be closed for a long time.</p>
+
+_______________________________________________________________________________________________________________________________
+
 <br>
 <p align="center">$\color{#0351a3}{𝗣𝗢𝗡𝗬𝗧𝗢𝗪𝗡​ 𝗦𝗛𝗜𝗣​ 𝗡𝗢𝗠𝗜𝗡𝗔𝗧𝗜𝗢𝗡​ 𝗣𝗔𝗚𝗘!}$</p><div align="center">
 <p align="center">$\color{#ee2689}{𝗡𝗢𝗠𝗜𝗡𝗔𝗧𝗘​ 𝗬𝗢𝗨​ 𝗔𝗡𝗗​ 𝗬𝗢𝗨𝗥 ​𝗙𝗥𝗜𝗘𝗡𝗗 ​𝗢𝗥 ​𝗣𝗔𝗥𝗧𝗡𝗘𝗥 ​𝗔𝗦 ​𝗔 ​𝗣𝗔𝗜𝗥𝗜𝗡𝗚!}$</p><div align="center">
