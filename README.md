@@ -1,14 +1,15 @@
 <p align="center">Short delays may happen! Nominations ARE NOT closed!! *PLEASE* Read the rules before nominating.</p>
-<p align="center">New nominations should be in! (12/4) Happy December!</p>
+<p align="center">New nominations should be in! (12/19) Happy Holidays, whatever you celebrate!</p>
 
 _______________________________________________________________________________________________________________________________
 
-<p align="center">Update ; December 12th</p>
+<p align="center">Update ; December 19th</p>
 
-<p align="center">There is a small delay due to me being busy with the holidays & family.</p>
-<p align="center">Newer nominations & nomination edits should be in some time before Saturday, December 19th.</p>
-<p align="center">Feel free to continue nominating! I promise we see them.</p>
-<p align="center">Nominations are not closed and will not be closed for a long time.</p>
+<p align="center">Sorry for the previous delays. Due to the holidays, I have been busy with family.</p>
+<p align="center">Newer nominations have been added into the nomination pool! Thank you for supporting our page.</p>
+<p align="center">Delays will continue to happen until the holidays clear up. Expect late updates, biweekly / triweekly at the very MOST.</p>
+<p align="center">Feel free to continue nominating. I promise we see them! Nominations are not closed and will not be closed for a long time.</p>
+<p align="center"></p>
 
 _______________________________________________________________________________________________________________________________
 
@@ -130,7 +131,7 @@ ________________________________________________________________________________
 
 [@soulidestroy](https://github.com/soulidestroy) and [@cl4uu83](https://github.com/cl4uu83) as Ponytown's ⋆━ Kaneka Yarao & Necto! - Utaloid
 
-[@NocturnalWhisper](https://github.com/NocturnalWhisper) and [@@hollylace](https://github.com/@hollylace) as Ponytown's ⋆━ Vee & Bassie! (Christmasshow) - Dandy's World
+[@NocturnalWhisper](https://github.com/NocturnalWhisper) and [@rubybunnie](https://github.com/@rubybunnie) as Ponytown's ⋆━ Vee & Bassie! (Christmasshow) - Dandy's World
 
 [@livingforest](https://github.com/livingforest), [@cutegirlsnearyou](https://github.com/cutegirlsnearyou) and [@rickgriimes](https://github.com/rickgriimes) as Ponytown's ⋆━ Arthur, Joui & Kaiser! - Paranormal Order
 
@@ -168,13 +169,25 @@ ________________________________________________________________________________
 
 [@B1TTER-PUPP3T](https://github.com/B1TTER-PUPP3T) and [@Takanobule](https://github.com/Takanobule) as Ponytown's ⋆━ Manjiro & Draken! - Tokyo Revengers
 
-[@silencedlove](https://github.com/silencedlove) and [@rosesnchampagne](https://github.com/rosesnchampagne) as Ponytown's ⋆━ Shuichi & Rantaro! - Danganronpa
+[@silencedlove](https://github.com/silencedlove) and [@aftercigarettes](https://github.com/aftercigarettes) as Ponytown's ⋆━ Shuichi & Rantaro! - Danganronpa
 
 [@hunger4life](https://github.com/hunger4life) and [@m4ckz0](https://github.com/m4ckz0) as Ponytown's ⋆━ Macaque & Wukong! (ShadowPeach) - Lego Monkie Kid
 
 [@zBankaSoli](https://github.com/zBankaSoli) and [@M4rkus101](https://github.com/M4rkus101) as Ponytown's ⋆━ Cappy0 & Rochas313! - RBLX ARG
 
 [@A-ReGect](https://github.com/A-ReGect) and [@rustylove](https://github.com/rustylove) as Ponytown's ⋆━ Camryn & Rusty! - TMIRB
+
+[@Enchantyy](https://github.com/Enchantyy) and [@TastyReality](https://github.com/TastyReality) as Ponytown's ⋆━ Minori & Haruka! - PJSK
+
+[@paradinknight](https://github.com/paradinknight) and [@emperorstim3e](https://github.com/emperorstim3e) as Ponytown's ⋆━ Leorio & Kurapika! - HunterXHunter
+
+[@deanwnchstr](https://github.com/deanwnchstr) and [@angeldearest](https://github.com/angeldearest) as Ponytown's ⋆━ Dean & Castiel! (Destiel) - Supernatural
+
+[@Symptoms-of-Devotion](https://github.com/Symptoms-of-Devotion) and [@SILE-NCE](https://github.com/SILE-NCE) as Ponytown's ⋆━ Medkit & Vinestaff! (Medstaff) - Phighting
+
+[@soukeyeeee](https://github.com/soukeyeeee) and [@TheLongLongHoliday](https://github.com/TheLongLongHoliday) as Ponytown's ⋆━ Rui Kamishiro & Tsukasa Tenma! (Queer Platonic) - PJSK
+
+[@OA-003](https://github.com/OA-003) and [@DIODA-IRL](https://github.com/DIODA-IRL) as Ponytown's ⋆━ Dessa & Dioda! (ElectricNeedle) - Dandy's World
 
 <br>
 __________________________________________________________________________________________
@@ -192,7 +205,7 @@ ________________________________________________________________________________
 
 [@B1TTER-PUPP3T](https://github.com/B1TTER-PUPP3T) as Ponytown's ⋆━ Manjiro Sano! - Tokyo Revengers
 
-[@biteofme](https://github.com/biteofme) as Ponytown's ⋆━ Mavis! - Hotel Transylvania
+[@aprettywreck](https://github.com/aprettywreck) as Ponytown's ⋆━ Sonic The Hedgehog! - Sonic
 
 [@BadTimesWithScar](https://github.com/BadTimesWithScar) as Ponytown's ⋆━ GoodTimesWithScar! - MCYT
 
@@ -205,6 +218,8 @@ ________________________________________________________________________________
 [@Cinnamorollpup](https://github.com/Cinnamorollpup) as Ponytown's ⋆━ Cinnamoroll! - Sanrio
 
 [@CinnamonSwirlHaze](https://github.com/CinnamonSwirlHaze) as Ponytown's ⋆━ Bee! - Bee and Puppycat
+
+[@ChanceInMyBed](https://github.com/ChanceInMyBed) as Ponytown's ⋆━ Scout! - Team Fortress 2
 
 [@Crazybloxer](https://github.com/Crazybloxer) as Ponytown's ⋆━ Crazyblox! - Flood Escape
 
@@ -229,6 +244,8 @@ ________________________________________________________________________________
 [@felixerine](https://github.com/felixerine) as Ponytown's ⋆━ Raymond The Mouse!
 
 [@FlSHB0NEZ](https://github.com/FlSHB0NEZ) as Ponytown's ⋆━ Ezreal! - League of Legends
+
+[@fou11egacy](https://github.com/fou11egacy) as Ponytown's ⋆━ Childe! - Genshin Impact
 
 [@greggingit](https://github.com/greggingit) as Ponytown's ⋆━ Enigma! - Reverse 1999
 
@@ -288,11 +305,21 @@ ________________________________________________________________________________
 
 [@onemorewish](https://github.com/onemorewish) as Ponytown's ⋆━ Princezam! - Lifesteal SMP
 
+[@pupvalite](https://github.com/pupvalite) as Ponytown's ⋆━ Astro Novalite! - Dandy's World
+
 [@qnakin](https://github.com/qnakin) as Ponytown's ⋆━ Anakin Skywalker! - Star Wars
 
 [@ryomxnsukuna](https://github.com/ryomxnsukuna) as Ponytown's ⋆━ Ryomen Sukuna! - Jujutsu Kaisen
 
 [@R3QUI3MSINN3R](https://github.com/R3QUI3MSINN3R) as Ponytown's ⋆━ Pizza Guy! - Pizza Guy Beta ᛝ Roblox
+
+[@siIenthiII](https://github.com/siIenthiII) as Ponytown's ⋆━ Mallorina! - Roblox Myth
+
+[@S0larSicle](https://github.com/S0larSicle) as Ponytown's ⋆━ Ichimatsu! - Osomatsu-San
+
+[@Symptoms-of-Devotion](https://github.com/Symptoms-of-Devotion) as Ponytown's ⋆━ Medkit! - Phighting
+
+[@SILE-NCE](https://github.com/SILE-NCE) as Ponytown's ⋆━ Vinestaff! - Phighting
 
 [@Sa9arata](https://github.com/sa9arata) as Ponytown's ⋆━ Saparata! - Unstable SMP
 
@@ -305,6 +332,8 @@ ________________________________________________________________________________
 [@twottimey](https://github.com/twottimey) as Ponytown's ⋆━ Two Time! - Forsaken
 
 [@Trickzterrr](https://github.com/Trickzterrr) as Ponytown's ⋆━ Ultron! - Marvel
+
+[@TheLongLongHoliday](https://github.com/TheLongLongHoliday) as Ponytown's ⋆━ Commander Data! - Star Trek
 
 [@tangopawsz](https://github.com/tangopawsz) as Ponytown's ⋆━ Aja Tarron! - Tales of Arcadia ᛝ 3 Below
 
